@@ -25,8 +25,8 @@ fun BottomButtonBox(
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .background(color = MaterialTheme.colorScheme.secondaryContainer)
-            .padding(20.dp),
+            .background(color = MaterialTheme.colorScheme.background)
+            .padding(horizontal = 24.dp, vertical = 20.dp),
         contentAlignment = Alignment.Center,
     ) {
         Button(
@@ -35,11 +35,12 @@ fun BottomButtonBox(
                 .fillMaxWidth()
                 .height(56.dp),
             enabled = isButtonEnabled,
-            shape = RoundedCornerShape(8.dp)
+            shape = RoundedCornerShape(50)
         ) {
             Text(
-                text = buttonText,
-                fontSize = 18.sp,
+                text = buttonText.uppercase(),
+                fontSize = 14.sp,
+                letterSpacing = 1.5.sp,
                 textAlign = TextAlign.Center,
             )
         }

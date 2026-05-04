@@ -1,6 +1,5 @@
 package gbcorp.c242.globalsurge.hub.ui.composable.screen.portfolio
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -23,8 +22,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import coil.compose.AsyncImage
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import gbcorp.c242.globalsurge.hub.data.repository.GLSRPortfolioRepository
@@ -42,8 +41,8 @@ fun PortfolioDetailsScreen(
                 .fillMaxSize()
                 .verticalScroll(rememberScrollState())
         ) {
-            Image(
-                painter = painterResource(id = it.imageRes),
+            AsyncImage(
+                model = it.imageUrl,
                 contentDescription = null,
                 modifier = Modifier
                     .fillMaxWidth()

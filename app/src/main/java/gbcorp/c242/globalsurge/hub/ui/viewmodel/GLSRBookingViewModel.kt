@@ -36,7 +36,7 @@ class GLSRBookingViewModel(
                         GLSRBookingUiState(
                             serviceName = service.name,
                             servicePrice = service.price,
-                            serviceImageRes = service.imageRes,
+                            serviceImageUrl = service.imageUrl,
                             bookingNumber = booking.bookingNumber,
                             customerFirstName = booking.customerFirstName,
                             customerLastName = booking.customerLastName,

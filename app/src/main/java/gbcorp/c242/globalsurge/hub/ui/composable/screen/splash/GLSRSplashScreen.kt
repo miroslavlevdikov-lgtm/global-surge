@@ -50,7 +50,7 @@ fun SplashScreen(
         contentAlignment = Alignment.Center
     ) {
         Image(
-            painter = painterResource(id = R.drawable.app_icon_big),
+            painter = painterResource(id = R.drawable.icon),
             contentDescription = null,
             modifier = Modifier
                 .size(200.dp)

@@ -3,38 +3,39 @@ package gbcorp.c242.globalsurge.hub.ui.theme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
 
 private val LightColors = lightColorScheme(
 
-    primary = Black,
-    onPrimary = White,
-    primaryContainer = DarkGrayContainer,
-    onPrimaryContainer = LightGrayContainer,
+    primary = RoyalBlue,
+    onPrimary = SlateCard,
+    primaryContainer = RoyalBlueContainer,
+    onPrimaryContainer = OnRoyalBlueContainer,
 
-    secondary = OffWhite,
-    onSecondary = Charcoal,
-    secondaryContainer = LightGrayContainer,
-    onSecondaryContainer = Charcoal,
+    secondary = SlateVariant,
+    onSecondary = InkNavy,
+    secondaryContainer = SlateVariant,
+    onSecondaryContainer = InkNavy,
 
-    tertiary = Gold,
-    onTertiary = White,
-    tertiaryContainer = LightGold,
-    onTertiaryContainer = ErrorDark,
+    tertiary = SurgeAmber,
+    onTertiary = SlateCard,
+    tertiaryContainer = SurgeAmberLight,
+    onTertiaryContainer = InkNavy,
 
-    background = White,
-    onBackground = Charcoal,
+    background = SlateLight,
+    onBackground = InkNavy,
 
-    surface = White,
-    onSurface = Charcoal,
-    surfaceVariant = SoftGray,
-    onSurfaceVariant = MediumGray,
+    surface = SlateCard,
+    onSurface = InkNavy,
+    surfaceVariant = SlateVariant,
+    onSurfaceVariant = InkMid,
 
-    outline = LightGray,
+    outline = Color(0xFFBFC8E0),
 
-    error = ErrorRed,
-    onError = White,
-    errorContainer = ErrorLight,
-    onErrorContainer = ErrorDark
+    error = AlertRed,
+    onError = SlateCard,
+    errorContainer = AlertRedLight,
+    onErrorContainer = AlertRedDark
 )
 
 @Composable

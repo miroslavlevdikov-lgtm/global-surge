@@ -6,7 +6,9 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -51,13 +53,16 @@ fun BookingsScreen(
         AlertDialog(
             onDismissRequest = { shouldShowDialog = false },
             confirmButton = {
-                TextButton(onClick = {
-                    viewModel.cancelBooking(canceledBookingNumber)
-                    canceledBookingNumber = ""
-                    shouldShowDialog = false
-                }) {
+                FilledTonalButton(
+                    onClick = {
+                        viewModel.cancelBooking(canceledBookingNumber)
+                        canceledBookingNumber = ""
+                        shouldShowDialog = false
+                    },
+                    shape = RoundedCornerShape(50)
+                ) {
                     Text(
-                        text = "Yes, cancel it",
+                        text = "Cancel Session",
                         color = MaterialTheme.colorScheme.error,
                     )
                 }
@@ -67,24 +72,26 @@ fun BookingsScreen(
                     canceledBookingNumber = ""
                     shouldShowDialog = false
                 }) {
-                    Text("No, keep it")
+                    Text("Keep it")
                 }
             },
             title = {
                 Text(
-                    text = "Cancel Booking",
+                    text = "Cancel Session?",
+                    style = MaterialTheme.typography.titleLarge
                 )
             },
             text = {
                 Text(
-                    text = "Are you sure you want to cancel this booking?",
+                    text = "Are you sure you want to cancel this advisory session? This action cannot be undone.",
                     textAlign = TextAlign.Justify,
+                    style = MaterialTheme.typography.bodyMedium
                 )
             },
-
-            containerColor = MaterialTheme.colorScheme.surface,
-            titleContentColor = MaterialTheme.colorScheme.primary,
-            textContentColor = MaterialTheme.colorScheme.onSurface,
+            shape = RoundedCornerShape(20.dp),
+            containerColor = MaterialTheme.colorScheme.surfaceVariant,
+            titleContentColor = MaterialTheme.colorScheme.onSurface,
+            textContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
 }

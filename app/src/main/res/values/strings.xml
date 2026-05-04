@@ -3,75 +3,77 @@
 
     <!-- shared -->
     <string name="price">£%1$.2f</string>
-    <string name="price_per_hour">£%1$.2f / per hour</string>
+    <string name="price_per_hour">£%1$.2f / hr</string>
 
     <!-- top bar titles -->
-    <string name="top_bar_home_title">Upstream Global</string>
-    <string name="top_bar_bookings_title">Bookings</string>
-    <string name="top_bar_article_details_title">Article Details</string>
-    <string name="top_bar_checkout_title">Checkout</string>
-    <string name="top_bar_settings_title">Settings</string>
-    <string name="top_bar_service_details_title">Details</string>
+    <string name="top_bar_home_title">GlobalSurge</string>
+    <string name="top_bar_bookings_title">My Sessions</string>
+    <string name="top_bar_article_details_title">Insight</string>
+    <string name="top_bar_checkout_title">Reserve</string>
+    <string name="top_bar_settings_title">Preferences</string>
+    <string name="top_bar_service_details_title">Service</string>
 
     <!-- bottom bar navigation item titles -->
-    <string name="bottom_bar_nav_item_home_title">Home</string>
-    <string name="bottom_bar_nav_item_bookings_title">Bookings</string>
-    <string name="bottom_bar_nav_item_settings_title">Settings</string>
-    <string name="bottom_bar_nav_item_portfolio_title">Portfolio</string>
-    <string name="top_bar_portfolio_title">Portfolio</string>
-    <string name="top_bar_portfolio_details_title">Case Details</string>
+    <string name="bottom_bar_nav_item_home_title">Engage</string>
+    <string name="bottom_bar_nav_item_bookings_title">Sessions</string>
+    <string name="bottom_bar_nav_item_settings_title">Profile</string>
+    <string name="bottom_bar_nav_item_portfolio_title">Impact</string>
+    <string name="top_bar_portfolio_title">Impact Cases</string>
+    <string name="top_bar_portfolio_details_title">Case Study</string>
 
     <!-- onboarding screen -->
-    <string name="page_1_title">Strategic Excellence</string>
-    <string name="page_2_title">Unmatched Professionalism</string>
-    <string name="page_3_title">Proven Results</string>
-    <string name="page_1_description">We deliver top-tier strategic management consulting to help organizations achieve sustainable growth.</string>
-    <string name="page_2_description">Our expert consultants bring data-driven insights and a wealth of experience to solve your most complex challenges.</string>
-    <string name="page_3_description">Transform your business with tailored strategies that deliver measurable outcomes and actionable roadmaps.</string>
-    <string name="next_button_title">Next</string>
-    <string name="start_button_title">Start</string>
+    <string name="page_1_title">Global Reach, Local Precision</string>
+    <string name="page_2_title">Data-Driven Strategy</string>
+    <string name="page_3_title">Accelerate Your Growth</string>
+    <string name="page_4_title">Built for Leaders</string>
+    <string name="page_1_description">We connect forward-thinking organisations with expert advisors who deliver real, measurable impact across markets and sectors.</string>
+    <string name="page_2_description">Every recommendation is grounded in rigorous analysis — turning complex data into clear decisions that drive competitive advantage.</string>
+    <string name="page_3_description">From market entry to operational scale-up, we design bespoke strategies that position your business to surge ahead of competitors.</string>
+    <string name="page_4_description">GlobalSurge partners with executive teams and boards to unlock next-level performance and sustain long-term enterprise value.</string>
+    <string name="next_button_title">Continue</string>
+    <string name="start_button_title">Get Started</string>
     <string name="skip_button_title">Skip</string>
 
     <!-- home screen -->
-    <string name="services_state_empty_primary_text">No services available</string>
-    <string name="our_services_label">Our Services</string>
-    <string name="button_view_details_text">View Details</string>
-    <string name="know_details_button_title">Know Details</string>
+    <string name="services_state_empty_primary_text">No engagements available</string>
+    <string name="our_services_label">Advisory Services</string>
+    <string name="button_view_details_text">Explore Service</string>
+    <string name="know_details_button_title">Learn More</string>
 
     <!-- service details -->
     <string name="service_image_description">Service</string>
-    <string name="button_book_consultation_text">Book Consultation</string>
-    <string name="service_details_state_empty_primary_text">No information available about this service</string>
-    <string name="service_description_title">Service description</string>
+    <string name="button_book_consultation_text">Reserve a Session</string>
+    <string name="service_details_state_empty_primary_text">No information available for this service</string>
+    <string name="service_description_title">About This Service</string>
     <string name="per_hour_label">per hour</string>
 
     <!-- checkout screen -->
     <string name="checkout_text_field_first_name">First Name</string>
     <string name="checkout_text_field_last_name">Last Name</string>
-    <string name="checkout_text_field_email">Email</string>
-    <string name="button_confirm_booking_text">Confirm Booking</string>
+    <string name="checkout_text_field_email">Email Address</string>
+    <string name="button_confirm_booking_text">Confirm Reservation</string>
 
     <!-- bookings screen -->
-    <string name="bookings_state_empty_primary_text">You have no bookings yet</string>
-    <string name="booking_number">Booking number: %1$s</string>
-    <string name="booking_customer">Customer: %1$s %2$s</string>
+    <string name="bookings_state_empty_primary_text">No sessions booked yet</string>
+    <string name="booking_number">Session #%1$s</string>
+    <string name="booking_customer">Client: %1$s %2$s</string>
 
     <!-- cancel booking dialog -->
-    <string name="cancel_booking_dialog_title">Cancel Booking?</string>
-    <string name="clear_card_dialog_text">Are you sure you want to cancel your booking?</string>
+    <string name="cancel_booking_dialog_title">Cancel Session?</string>
+    <string name="clear_card_dialog_text">Are you sure you want to cancel this session?</string>
 
     <!-- settings screen -->
     <string name="settings_screen_company_label">Company</string>
     <string name="settings_screen_version_label">Version</string>
-    <string name="settings_screen_customer_support_label">Customer Support</string>
-    <string name="settings_screen_copyright">© 2026 Upstream Global. All rights reserved.</string>
-    <string name="company_name">UPSTREAM GLOBAL VENTURES LIMITED</string>
+    <string name="settings_screen_customer_support_label">Support</string>
+    <string name="settings_screen_copyright">© 2026 GlobalSurge. All rights reserved.</string>
+    <string name="company_name">GLOBALSURGE ADVISORY LIMITED</string>
     <string name="app_version">1.0.0</string>
-    <string name="customer_support_link">https://uppstreemglobbalventturess.uk/</string>
+    <string name="customer_support_link">https://globalsurge.advisory/</string>
 
-    <string name="checkout_dialog_title">Booking Confirmed!</string>
-    <string name="checkout_dialog_consultant_notice">Our consultant will be waiting for you in an online conference or at the office address at the appointed time.</string>
-    <string name="checkout_dialog_service_label">Service: %1$s</string>
-    <string name="checkout_dialog_time_label">Time: %1$s</string>
-    <string name="checkout_dialog_button_ok">Great!</string>
+    <string name="checkout_dialog_title">Session Confirmed!</string>
+    <string name="checkout_dialog_consultant_notice">Your advisor will connect via video conference or at our office at the scheduled time. A calendar invite will be sent to your email.</string>
+    <string name="checkout_dialog_service_label">Engagement: %1$s</string>
+    <string name="checkout_dialog_time_label">Scheduled: %1$s</string>
+    <string name="checkout_dialog_button_ok">Excellent!</string>
 </resources>

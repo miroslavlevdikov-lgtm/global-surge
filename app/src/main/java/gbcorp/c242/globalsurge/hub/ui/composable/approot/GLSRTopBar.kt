@@ -2,12 +2,12 @@ package gbcorp.c242.globalsurge.hub.ui.composable.approot
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -36,14 +36,15 @@ fun GLSRTopBar(
 ) {
     val canNavigateBack = currentDestination.matchesAnyRoute(canNavigateBackRoutes)
 
-    TopAppBar(
+    CenterAlignedTopAppBar(
         title = {
             Text(
-                text = getTitle(currentDestination)?.let { stringResource(it).uppercase() }.orEmpty()
+                text = getTitle(currentDestination)?.let { stringResource(it) }.orEmpty(),
+                style = MaterialTheme.typography.titleLarge,
             )
         },
 
-        modifier = Modifier.shadow(6.dp),
+        modifier = Modifier.shadow(4.dp),
 
         navigationIcon = {
             if (canNavigateBack) {
@@ -51,15 +52,15 @@ fun GLSRTopBar(
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.ArrowBack,
                         contentDescription = "Navigate Back",
-                        tint = MaterialTheme.colorScheme.primary,
+                        tint = MaterialTheme.colorScheme.onPrimaryContainer,
                     )
                 }
             }
         },
 
-        colors = TopAppBarDefaults.topAppBarColors(
-            containerColor = MaterialTheme.colorScheme.surface,
-            titleContentColor = MaterialTheme.colorScheme.primary,
+        colors = TopAppBarDefaults.centerAlignedTopAppBarColors(
+            containerColor = MaterialTheme.colorScheme.primaryContainer,
+            titleContentColor = MaterialTheme.colorScheme.onPrimaryContainer,
         ),
     )
 }

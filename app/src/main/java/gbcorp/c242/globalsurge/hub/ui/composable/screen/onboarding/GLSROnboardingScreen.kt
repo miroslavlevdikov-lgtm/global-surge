@@ -2,16 +2,20 @@ package gbcorp.c242.globalsurge.hub.ui.composable.screen.onboarding
 
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
-import androidx.compose.material3.Button
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -24,7 +28,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import gbcorp.c242.globalsurge.hub.R
 import gbcorp.c242.globalsurge.hub.ui.viewmodel.GLSROnboardingViewModel
 import kotlinx.coroutines.launch
@@ -51,6 +54,11 @@ private val onboardingPagesContent = listOf(
         titleRes = R.string.page_3_title,
         descriptionRes = R.string.page_3_description,
         imageRes = R.drawable.onboarding_3,
+    ),
+    OnboardingContent(
+        titleRes = R.string.page_4_title,
+        descriptionRes = R.string.page_4_description,
+        imageRes = R.drawable.onboarding_1,
     ),
 )
 
@@ -99,23 +107,27 @@ private fun OnboardingScreenContent(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(vertical = 16.dp),
+                .padding(vertical = 20.dp),
             horizontalArrangement = Arrangement.Center,
             verticalAlignment = Alignment.CenterVertically
         ) {
             repeat(pagerState.pageCount) { iteration ->
-                val color = if (pagerState.currentPage == iteration) {
-                    MaterialTheme.colorScheme.primary
-                } else {
-                    MaterialTheme.colorScheme.primary.copy(alpha = 0.3f)
-                }
-                androidx.compose.foundation.layout.Box(
+                val isActive = pagerState.currentPage == iteration
+                val dotWidth by animateDpAsState(
+                    targetValue = if (isActive) 24.dp else 8.dp,
+                    label = "dot_width"
+                )
+                Box(
                     modifier = Modifier
                         .padding(horizontal = 4.dp)
-                        .size(8.dp)
+                        .width(dotWidth)
+                        .height(8.dp)
                         .background(
-                            color = color,
-                            shape = androidx.compose.foundation.shape.CircleShape
+                            color = if (isActive)
+                                MaterialTheme.colorScheme.primary
+                            else
+                                MaterialTheme.colorScheme.primary.copy(alpha = 0.25f),
+                            shape = RoundedCornerShape(50)
                         )
                 )
             }
@@ -148,8 +160,8 @@ private fun ControlPanel(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(top = 10.dp, bottom = 30.dp)
-            .padding(horizontal = 15.dp),
+            .padding(top = 8.dp, bottom = 32.dp)
+            .padding(horizontal = 20.dp),
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically,
     ) {
@@ -158,19 +170,21 @@ private fun ControlPanel(
         ) {
             Text(
                 text = stringResource(R.string.skip_button_title),
-                fontSize = 20.sp,
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
 
-        Button(
+        FilledTonalButton(
             onClick = onNextClick,
+            shape = RoundedCornerShape(50),
         ) {
             Text(
                 text = if (isLastPage)
                     stringResource(R.string.start_button_title)
                 else
                     stringResource(R.string.next_button_title),
-                fontSize = 20.sp,
+                style = MaterialTheme.typography.labelLarge,
             )
         }
     }

@@ -22,7 +22,7 @@ fun CardBase(
         onClick = onClick ?: { },
         modifier = modifier,
         enabled = onClick != null,
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(4.dp),
         colors = CardDefaults.cardColors(
             containerColor = containerColor,
             contentColor = contentColor,

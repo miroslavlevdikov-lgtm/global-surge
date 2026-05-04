@@ -1,6 +1,5 @@
 package gbcorp.c242.globalsurge.hub.data.repository
 
-import gbcorp.c242.globalsurge.hub.R
 import gbcorp.c242.globalsurge.hub.data.model.PortfolioModel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flowOf
@@ -9,55 +8,55 @@ class GLSRPortfolioRepository {
     private val cases = listOf(
         PortfolioModel(
             id = 1,
-            title = "Digital Transformation for Retail Leader",
-            companyName = "Global Retail Corp",
-            description = "Transformation of legacy operations into a cloud-based omnichannel system.",
-            fullText = "Detailed description of the digital transformation project. We implemented a new ERP system integrated with a customer data platform, enabling real-time inventory tracking and personalized marketing across all channels. The transition involved training for over 500 employees and total restructuring of the supply chain management processes.",
+            title = "AI-Powered Supply Chain Overhaul",
+            companyName = "Nexvera Logistics Group",
+            description = "End-to-end reinvention of a global logistics network using predictive AI and real-time data orchestration.",
+            fullText = "Nexvera Logistics Group faced mounting pressure from rising fuel costs, unpredictable demand surges, and increasingly fragmented supplier relationships. We embedded a cross-functional team of strategy advisors and data scientists directly within their operations leadership. Together we designed a machine-learning demand forecasting engine, re-architected the supplier tiering model, and introduced dynamic routing algorithms. Implementation spanned fourteen months across six regional hubs. Beyond the technology, we redesigned governance structures and trained over 300 operational staff. The transformation positioned Nexvera as a benchmark for intelligent logistics in its sector.",
             keyIndicators = listOf(
-                "Efficiency Increase" to "40%",
-                "Cost Reduction" to "25%",
-                "Revenue Growth" to "15%"
+                "Delivery Accuracy" to "98.4%",
+                "Cost per Unit" to "-31%",
+                "Inventory Waste" to "-44%"
             ),
-            imageRes = R.drawable.portfolio_1,
+            imageUrl = "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=800"
         ),
         PortfolioModel(
             id = 2,
-            title = "Operational Excellence in Manufacturing",
-            companyName = "InterIndus Ltd",
-            description = "Lean manufacturing implementation to reduce waste and improve throughput.",
-            fullText = "We applied lean methodologies to the production floor of a major automotive parts manufacturer. This included Six Sigma training, automated quality control integration, and reorganized floor layouts. The goal was to eliminate non-value-added activities and create a culture of continuous improvement.",
+            title = "Revenue Turnaround for Mid-Market Retailer",
+            companyName = "Harwick & Sons PLC",
+            description = "Rapid commercial reset and pricing strategy overhaul to restore profitability in a declining UK retail environment.",
+            fullText = "Harwick & Sons had experienced three consecutive years of declining margins driven by outdated category management, a fragmented pricing architecture, and over-reliance on promotional discounting. Our team conducted a deep commercial diagnostic, uncovering £18M in recoverable margin through smarter pricing, range rationalisation, and supplier renegotiation. We introduced a customer cohort model that enabled targeted promotions with measurable ROI. A new commercial operations rhythm — weekly trading reviews, rolling four-week forecasts, and a real-time gross margin dashboard — was embedded within ninety days. Within eighteen months, EBITDA had grown by 22%.",
             keyIndicators = listOf(
-                "Production Speed" to "+30%",
-                "Defect Rate" to "-50%",
-                "ROI" to "200%"
+                "EBITDA Growth" to "+22%",
+                "Margin Recovery" to "£18M",
+                "Promo ROI" to "+3.1x"
             ),
-            imageRes = R.drawable.portfolio_2,
+            imageUrl = "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800"
         ),
         PortfolioModel(
             id = 3,
-            title = "Strategic Roadmap for Fintech Scale-up",
-            companyName = "PayMove Innovations",
-            description = "Defining market entry strategy and scaling the organizational structure.",
-            fullText = "A strategy project to guide a rapidly growing fintech company into the European market. We conducted extensive market analysis, defined the competitive positioning, and developed a hiring roadmap for local leadership. The project also included regulatory compliance assessment and partner ecosystem mapping.",
+            title = "Regulatory Compliance at Scale",
+            companyName = "Cardex Financial Services",
+            description = "Designing and implementing a firm-wide compliance architecture ahead of FCA Consumer Duty obligations.",
+            fullText = "With the FCA's Consumer Duty regulation approaching, Cardex Financial Services faced an enormous compliance transformation spanning its product, risk, and customer service divisions. We led a firm-wide readiness assessment, identifying 47 distinct gaps across product design, vulnerable customer identification, and outcome monitoring. Our advisory team designed the target compliance architecture, wrote the core policy suite, and built a Consumer Duty outcomes dashboard integrated into the firm's existing risk reporting infrastructure. Training programmes were deployed across 1,200 employees in eight weeks. Cardex became one of the first mid-tier firms to receive regulatory confirmation of compliance readiness.",
             keyIndicators = listOf(
-                "Market Entry Time" to "-4 months",
-                "User Base" to "2x",
-                "New Markets" to "3"
+                "Gaps Resolved" to "47 / 47",
+                "Staff Trained" to "1,200+",
+                "Time to Readiness" to "16 weeks"
             ),
-            imageRes = R.drawable.portfolio_3,
+            imageUrl = "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800"
         ),
         PortfolioModel(
             id = 4,
-            title = "Organizational Redesign for Global Charity",
-            companyName = "EarthCare Alliance",
-            description = "Restructuring a non-profit organization for faster response and impact.",
-            fullText = "Our team redesigned the organizational structure of a global environmental charity to enable decentralized decision-making. By creating project-based agile cells, we reduced bureaucracy and allowed field teams to respond to crises more effectively. We also integrated new digital donation systems for transparency.",
+            title = "International Expansion into Southeast Asia",
+            companyName = "Lumenera Technologies",
+            description = "Designing a staged market entry strategy for a B2B SaaS company targeting Singapore, Malaysia, and Indonesia.",
+            fullText = "Lumenera Technologies had strong traction in Europe but faced limited knowledge of Southeast Asian enterprise buying behaviour, regulatory nuances, and partner ecosystems. We conducted primary research across 80 enterprise prospects in three markets, benchmarked six regional competitors, and mapped the partner landscape. Based on our findings, we recommended a Singapore-first model with a hub-and-spoke expansion into Malaysia and Indonesia in years two and three. We also designed a localisation framework covering pricing, contract structure, and customer success delivery. Within twelve months of launch, Lumenera had secured 14 enterprise clients and exceeded Year 1 ARR targets by 35%.",
             keyIndicators = listOf(
-                "Response Time" to "-60%",
-                "Fundraising Growth" to "20%",
-                "Impact Scope" to "+45%"
+                "Year 1 ARR" to "+35% vs target",
+                "Enterprise Clients" to "14",
+                "Markets Entered" to "3"
             ),
-            imageRes = R.drawable.portfolio_4,
+            imageUrl = "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800"
         )
     )
 

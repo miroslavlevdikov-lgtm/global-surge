@@ -1,6 +1,5 @@
 package gbcorp.c242.globalsurge.hub.ui.composable.screen.servicedetails
 
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -21,11 +20,11 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import coil.compose.AsyncImage
 import gbcorp.c242.globalsurge.hub.R
 import gbcorp.c242.globalsurge.hub.data.model.ServiceModel
 import gbcorp.c242.globalsurge.hub.ui.composable.shared.BottomButtonBox
@@ -100,8 +99,8 @@ private fun ServicesDetailsPopulated(
                 .verticalScroll(scrollState)
         ) {
 
-            Image(
-                painter = painterResource(id = service.imageRes),
+            AsyncImage(
+                model = service.imageUrl,
                 contentDescription = stringResource(R.string.service_image_description),
                 contentScale = ContentScale.Crop,
                 modifier = Modifier

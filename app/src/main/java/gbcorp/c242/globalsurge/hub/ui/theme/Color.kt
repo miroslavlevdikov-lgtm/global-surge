@@ -2,21 +2,21 @@ package gbcorp.c242.globalsurge.hub.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Black = Color(0xFF0A0A0A)
-val Charcoal = Color(0xFF333333)
-val MediumGray = Color(0xFF666666)
+val RoyalBlue = Color(0xFF2455CE)
+val RoyalBlueDark = Color(0xFF1A3D9A)
+val RoyalBlueContainer = Color(0xFFD6E0FF)
+val OnRoyalBlueContainer = Color(0xFF001358)
 
-val LightGray = Color(0xFFE5E5E5)
-val SoftGray = Color(0xFFF0F0F0)
-val OffWhite = Color(0xFFF8F8F8)
-val White = Color(0xFFFFFFFF)
+val SlateLight = Color(0xFFF0F4FF)
+val SlateCard = Color(0xFFFFFFFF)
+val SlateVariant = Color(0xFFE2E8F8)
 
-val Gold = Color(0xFFC4A477)
-val LightGold = Color(0xFFE6D2B6)
+val InkNavy = Color(0xFF0D1B3E)
+val InkMid = Color(0xFF3A4A6B)
 
-val DarkGrayContainer = Color(0xFF2A2A2A)
-val LightGrayContainer = Color(0xFFEDEDED)
+val SurgeAmber = Color(0xFFE98B2A)
+val SurgeAmberLight = Color(0xFFFFEDD5)
 
-val ErrorRed = Color(0xFFB3261E)
-val ErrorLight = Color(0xFFF9DEDC)
-val ErrorDark = Color(0xFF410E0B)
+val AlertRed = Color(0xFFB3261E)
+val AlertRedLight = Color(0xFFF9DEDC)
+val AlertRedDark = Color(0xFF410E0B)
